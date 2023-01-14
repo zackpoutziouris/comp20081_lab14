@@ -28,10 +28,10 @@ public class ZipOutputStreamExample {
         zipParameters.setCompressionLevel(CompressionLevel.MAXIMUM);
         zipParameters.setEncryptionMethod(EncryptionMethod.AES);
         try{
-            ZipFile zipFile = new ZipFile("/home/pedro/filename.zip", "password".toCharArray());
-            zipFile.addFolder(new File("/home/pedro/folder_to_add"), zipParameters);
-            zipFile.addFile(new File("/home/pedro/folder_to_add/aFile.txt"), zipParameters);
-            zipFile.addFile(new File("/home/pedro/folder_to_add/bFile.txt"), zipParameters);
+            ZipFile zipFile = new ZipFile("/home/ntu-user/filename.zip", "password".toCharArray());
+            zipFile.addFolder(new File("/home/ntu-user/folder_to_add"), zipParameters);
+            zipFile.addFile(new File("/home/ntu-user/folder_to_add/aFile.txt"), zipParameters);
+            zipFile.addFile(new File("/home/ntu-user/folder_to_add/bFile.txt"), zipParameters);
             System.out.println("File zipped with success");
         }
         catch(Exception e) 
@@ -40,8 +40,8 @@ public class ZipOutputStreamExample {
             
         }
         try{
-            ZipFile zipFile = new ZipFile("/home/pedro/filename.zip", "password".toCharArray());
-            zipFile.extractAll("/home/pedro/destination_directory");
+            ZipFile zipFile = new ZipFile("/home/ntu-user/filename.zip", "password".toCharArray());
+            zipFile.extractAll("/home/ntu-user/destination_directory");
             System.out.println("File unzipped with success");
         }
         catch(Exception e) 
